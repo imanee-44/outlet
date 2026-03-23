@@ -122,7 +122,7 @@ export default function ProductDetail() {
             <h1 className="product-title">{product.name}</h1>
 
             <div className="product-price-row">
-              <span className="product-price">{product.price} €</span>
+              <span className="product-price">{product.price} DH</span>
               <span className="product-condition-badge">
                 {product.condition}
               </span>

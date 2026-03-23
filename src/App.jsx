@@ -9,6 +9,10 @@ import Cart from './pages/Cart';
 import Wishlist from './pages/Wishlist';
 import Login from './pages/Login';
 import Register from './pages/Register';
+import AdminLayout from './pages/admin/AdminLayout';
+import Dashboard from './pages/admin/Dashboard';
+import AdminProducts from './pages/admin/AdminProducts';
+import AdminOrders from './pages/admin/AdminOrders';
 import './App.css';
 
 function Layout({ children, hideFooter }) {
@@ -65,6 +69,14 @@ export default function App() {
                 <Wishlist />
               </Layout>
             } />
+
+            {/* Admin Routes */}
+            <Route path="/admin" element={<AdminLayout />}>
+              <Route index element={<Dashboard />} />
+              <Route path="products" element={<AdminProducts />} />
+              <Route path="orders" element={<AdminOrders />} />
+              <Route path="settings" element={<div className="admin-content"><h1>Paramètres</h1><p>Configuration de la boutique.</p></div>} />
+            </Route>
 
             {/* 404 */}
             <Route path="*" element={

@@ -72,7 +72,7 @@ export default function Cart() {
                         </div>
                       </div>
 
-                      <div className="cart-item-price">{item.price} €</div>
+                      <div className="cart-item-price">{item.price} DH</div>
                     </div>
                   </div>
                 ))}
@@ -87,7 +87,7 @@ export default function Cart() {
                 {items.map(item => (
                   <div key={item.id} className="summary-row">
                     <span className="summary-item-name">{item.name}</span>
-                    <span>{item.price} €</span>
+                    <span>{item.price} DH</span>
                   </div>
                 ))}
               </div>
@@ -96,7 +96,7 @@ export default function Cart() {
 
               <div className="summary-row summary-subtotal">
                 <span>Sous-total</span>
-                <span>{total} €</span>
+                <span>{total} DH</span>
               </div>
 
               <div className="summary-row summary-shipping">
@@ -108,7 +108,7 @@ export default function Cart() {
 
               <div className="summary-row summary-total">
                 <span>Total</span>
-                <span>{total} €</span>
+                <span>{total} DH</span>
               </div>
 
               <button className="btn btn-primary checkout-btn">

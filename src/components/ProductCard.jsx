@@ -81,7 +81,7 @@ export default function ProductCard({ product, delay = 0 }) {
         </div>
         <Link to={`/product/${product.slug}`} className="card-name">{product.name}</Link>
         <div className="card-bottom">
-          <span className="card-price">{product.price} €</span>
+          <span className="card-price">{product.price} DH</span>
           <span className="card-condition">{product.condition}</span>
         </div>
       </div>

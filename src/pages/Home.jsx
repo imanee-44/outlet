@@ -2,18 +2,18 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Star, Sparkles } from 'lucide-react';
 import ProductCard from '../components/ProductCard';
+import heroImg from '../assets/hero-bg.png';
 import { products, categories } from '../data/products';
 import './Home.css';
 
 const HERO_SLIDES = [
   {
-    image: 'https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1600&q=80',
-    tag: 'Collection Printemps',
-    title: 'Pieces Uniques, Histoires Infinies',
-    titleLines: ['Pieces Uniques,', 'Histoires Infinies'],
-    sub: 'Chaque vetement est authentique et en un seul exemplaire',
+    image: heroImg,
+    tag: 'Mode Vintage',
+    title: "L'Elegance du Deja-vecu",
+    titleLines: ["L'Elegance du", 'Deja-vecu'],
+    sub: 'Des pieces selectionnees avec soin pour leur caractere unique',
   },
-
 ];
 
 const MARQUEE_ITEMS = ['Mode Durable', 'Piece Unique', 'Vintage', 'Authentique', 'Second-main', 'Style Intemporel'];
@@ -40,10 +40,15 @@ const TESTIMONIALS = [
 ];
 
 const CAT_DATA = [
-  { slug: 'robes',       label: 'Robes',      img: 'https://images.unsplash.com/photo-1590487988256-9ed24133863e?w=500&q=75' },
-  { slug: 'manteaux',   label: 'Manteaux',    img: 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=500&q=75' },
-  { slug: 'hauts',      label: 'Hauts',       img: 'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&q=75' },
-  { slug: 'accessoires',label: 'Accessoires', img: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500&q=75' },
+  { slug: 'caftans',    label: 'Caftans',    img: 'https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500&q=75' },
+  { slug: 'jellaba',    label: 'Jellaba',    img: 'https://images.unsplash.com/photo-1518458028434-5cf900293026?w=500&q=75' },
+  { slug: 'blazers',    label: 'Blazers',    img: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&q=75' },
+  { slug: 'vestes',     label: 'Vestes',     img: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&q=75' },
+  { slug: 'sweats',     label: 'Sweats',     img: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=75' },
+  { slug: 'ensembles',  label: 'Ensembles',  img: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&q=75' },
+  { slug: 'sacs',       label: 'Sacs',       img: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500&q=75' },
+  { slug: 'bas',        label: 'Bas',        img: 'https://images.unsplash.com/photo-1542272604-787c3835535d?w=500&q=75' },
+  { slug: 'robes',      label: 'Robes',      img: 'https://images.unsplash.com/photo-1590487988256-9ed24133863e?w=500&q=75' },
 ];
 
 const TRUST_ITEMS = [

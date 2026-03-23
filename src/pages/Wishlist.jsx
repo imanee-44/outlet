@@ -48,7 +48,7 @@ export default function Wishlist() {
                     <span className="wl-brand">{item.brand}</span>
                     <Link to={`/product/${item.slug}`} className="wl-name">{item.name}</Link>
                     <div className="wl-bottom">
-                      <span className="wl-price">{item.price} €</span>
+                      <span className="wl-price">{item.price} DH</span>
                       <span className="wl-size">T. {item.size}</span>
                     </div>
                     <div className="wl-actions">

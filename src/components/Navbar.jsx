@@ -78,6 +78,9 @@ export default function Navbar() {
               {cartCount > 0 && <span className="badge-count">{cartCount}</span>}
             </Link>
 
+            <Link to="/admin" className="btn btn-ghost nav-auth-btn text-sm ls-wide" style={{ color: 'var(--color-terracotta)' }}>
+              Admin
+            </Link>
             <Link to="/login" className="btn btn-ghost nav-auth-btn text-sm ls-wide">
               Connexion
             </Link>
